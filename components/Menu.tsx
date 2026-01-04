@@ -3,10 +3,25 @@
 import { useState } from "react";
 import Image from "next/image";
 
+type MenuItem = {
+  name: string;
+  price: number;
+  popular?: boolean;
+  vegan?: boolean;
+  seafood?: boolean;
+};
+
+type MenuCategory = {
+  title: string;
+  subtitle?: string;
+  note?: string;
+  items: MenuItem[];
+};
+
 export default function Menu() {
   const [activeTab, setActiveTab] = useState("combinations");
 
-  const menuCategories = {
+  const menuCategories: Record<string, MenuCategory> = {
     combinations: {
       title: "Combinations",
       items: [
@@ -129,17 +144,17 @@ export default function Menu() {
               <div className="flex justify-between items-start mb-2">
                 <h3 className="text-xl font-semibold text-white flex items-center gap-2">
                   {item.name}
-                  {item.popular && (
+                  {item.popular === true && (
                     <span className="text-xs bg-red-600 text-white px-2 py-1 rounded">MOST POPULAR</span>
                   )}
                 </h3>
               </div>
               <div className="flex items-center justify-between mt-4">
                 <div className="flex gap-2">
-                  {item.vegan && (
+                  {item.vegan === true && (
                     <span className="text-xs bg-green-600 text-white px-2 py-1 rounded">VEGAN</span>
                   )}
-                  {item.seafood && (
+                  {item.seafood === true && (
                     <span className="text-xs bg-blue-600 text-white px-2 py-1 rounded">SEAFOOD</span>
                   )}
                 </div>
