@@ -92,12 +92,12 @@ export default function Menu() {
   };
 
   return (
-    <section id="menu" className="py-20 bg-dark">
+    <section id="menu" className="py-20 bg-black">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center mb-12">
-          <h2 className="text-4xl sm:text-5xl font-bold mb-4">
-            <span className="text-gradient">Our Menu</span>
+          <h2 className="text-4xl sm:text-5xl font-bold mb-4 text-white">
+            Our Menu
           </h2>
           <p className="text-gray-400 text-lg max-w-2xl mx-auto">
             All meals are served with fried rice, our seasonal vegetables & signature sauces. 
@@ -125,7 +125,7 @@ export default function Menu() {
               onClick={() => setActiveTab(key)}
               className={`px-6 py-3 rounded-lg font-semibold transition-all ${
                 activeTab === key
-                  ? "bg-gradient-to-r from-yellow-400 via-orange-500 to-red-600 text-dark"
+                  ? "bg-red-600 text-white"
                   : "bg-gray-800 text-white hover:bg-gray-700"
               }`}
             >
@@ -158,7 +158,7 @@ export default function Menu() {
                     <span className="text-xs bg-blue-600 text-white px-2 py-1 rounded">SEAFOOD</span>
                   )}
                 </div>
-                <span className="text-2xl font-bold text-gradient">${item.price}</span>
+                <span className="text-2xl font-bold text-red-500">${item.price}</span>
               </div>
             </div>
           ))}

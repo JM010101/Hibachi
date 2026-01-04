@@ -15,12 +15,12 @@ export default function ServiceAreas() {
   ];
 
   return (
-    <section className="py-20 bg-dark">
+    <section className="py-20 bg-black">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center mb-12">
-          <h2 className="text-4xl sm:text-5xl font-bold mb-4">
-            <span className="text-gradient">Service Areas</span>
+          <h2 className="text-4xl sm:text-5xl font-bold mb-4 text-white">
+            Service Areas
           </h2>
           <p className="text-gray-400 text-lg">
             We proudly serve Southern California
@@ -34,7 +34,7 @@ export default function ServiceAreas() {
               key={index}
               className="bg-gray-900 rounded-lg p-6 text-center border border-gray-800 hover:border-yellow-400 transition-all hover:shadow-lg"
             >
-              <div className="w-12 h-12 bg-gradient-to-r from-yellow-400 to-orange-500 rounded-full flex items-center justify-center mx-auto mb-3">
+              <div className="w-12 h-12 bg-red-600 rounded-full flex items-center justify-center mx-auto mb-3">
                 <svg
                   className="w-6 h-6 text-dark"
                   fill="none"

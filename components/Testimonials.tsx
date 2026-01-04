@@ -27,12 +27,12 @@ export default function Testimonials() {
   ];
 
   return (
-    <section className="py-20 bg-gradient-to-b from-gray-900 to-dark">
+    <section id="testimonials" className="py-20 bg-black">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center mb-12">
-          <h2 className="text-4xl sm:text-5xl font-bold mb-4">
-            <span className="text-gradient">What Our Clients Say</span>
+          <h2 className="text-4xl sm:text-5xl font-bold mb-4 text-white">
+            What Our Clients Say
           </h2>
           <p className="text-gray-400 text-lg">
             Don't just take our word for it
@@ -50,7 +50,7 @@ export default function Testimonials() {
                 {[...Array(testimonial.rating)].map((_, i) => (
                   <svg
                     key={i}
-                    className="w-5 h-5 text-yellow-400"
+                    className="w-5 h-5 text-red-500"
                     fill="currentColor"
                     viewBox="0 0 20 20"
                   >

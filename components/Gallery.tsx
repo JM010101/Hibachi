@@ -11,12 +11,12 @@ export default function Gallery() {
   ];
 
   return (
-    <section id="gallery" className="py-20 bg-dark">
+    <section id="gallery" className="py-20 bg-black">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center mb-12">
-          <h2 className="text-4xl sm:text-5xl font-bold mb-4">
-            <span className="text-gradient">Gallery</span>
+          <h2 className="text-4xl sm:text-5xl font-bold mb-4 text-white">
+            Gallery
           </h2>
           <p className="text-gray-400 text-lg">
             See our hibachi catering in action
@@ -61,7 +61,7 @@ export default function Gallery() {
             href="https://instagram.com"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-block bg-gradient-to-r from-yellow-400 via-orange-500 to-red-600 text-dark font-bold px-8 py-3 rounded-lg hover:shadow-2xl hover:scale-105 transition-all duration-300 transform"
+            className="inline-block bg-red-600 hover:bg-red-700 text-white font-bold px-8 py-3 rounded-lg transition-all duration-300 transform hover:scale-105"
           >
             Follow Us on Instagram
           </a>

@@ -45,12 +45,12 @@ export default function FAQ() {
   };
 
   return (
-    <section id="faq" className="py-20 bg-dark">
+    <section id="faq" className="py-20 bg-black">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center mb-12">
-          <h2 className="text-4xl sm:text-5xl font-bold mb-4">
-            <span className="text-gradient">Frequently Asked Questions</span>
+          <h2 className="text-4xl sm:text-5xl font-bold mb-4 text-white">
+            Frequently Asked Questions
           </h2>
           <p className="text-gray-400 text-lg">
             Everything you need to know
@@ -69,10 +69,10 @@ export default function FAQ() {
                 className="w-full px-6 py-4 text-left flex items-center justify-between hover:bg-gray-800 transition-colors"
               >
                 <span className="text-white font-semibold text-lg">{faq.question}</span>
-                <svg
-                  className={`w-5 h-5 text-yellow-400 transition-transform ${
-                    openIndex === index ? "rotate-180" : ""
-                  }`}
+                  <svg
+                    className={`w-5 h-5 text-red-500 transition-transform ${
+                      openIndex === index ? "rotate-180" : ""
+                    }`}
                   fill="none"
                   stroke="currentColor"
                   viewBox="0 0 24 24"
@@ -99,7 +99,7 @@ export default function FAQ() {
           <p className="text-gray-400 mb-4">Still have questions?</p>
           <a
             href="#reserve"
-            className="inline-block bg-gradient-to-r from-yellow-400 via-orange-500 to-red-600 text-dark font-bold px-8 py-3 rounded-lg hover:shadow-2xl hover:scale-105 transition-all duration-300 transform"
+            className="inline-block bg-red-600 hover:bg-red-700 text-white font-bold px-8 py-3 rounded-lg transition-all duration-300 transform hover:scale-105"
           >
             Contact Us
           </a>

@@ -31,12 +31,12 @@ export default function Booking() {
   };
 
   return (
-    <section id="reserve" className="py-20 bg-gradient-to-b from-dark to-gray-900">
+    <section id="reserve" className="py-20 bg-black">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center mb-12">
-          <h2 className="text-4xl sm:text-5xl font-bold mb-4">
-            <span className="text-gradient">Reserve Now</span>
+          <h2 className="text-4xl sm:text-5xl font-bold mb-4 text-white">
+            Reserve Now
           </h2>
           <p className="text-gray-400 text-lg">
             Book your hibachi catering experience today
@@ -45,25 +45,25 @@ export default function Booking() {
 
         {/* Booking Steps */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
-          <div className="text-center p-6 bg-gray-900 rounded-lg border border-gray-800">
-            <div className="w-16 h-16 bg-gradient-to-r from-yellow-400 to-orange-500 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold text-dark">
+          <div className="text-center p-6 bg-gray-900 rounded-lg border border-yellow-600/30">
+            <div className="w-16 h-16 bg-red-600 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold text-white">
               1
             </div>
-            <h3 className="text-xl font-semibold mb-2">Select Date & Menu</h3>
+            <h3 className="text-xl font-semibold mb-2 text-white">Select Date & Menu</h3>
             <p className="text-gray-400">Choose your preferred date and menu options</p>
           </div>
-          <div className="text-center p-6 bg-gray-900 rounded-lg border border-gray-800">
-            <div className="w-16 h-16 bg-gradient-to-r from-yellow-400 to-orange-500 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold text-dark">
+          <div className="text-center p-6 bg-gray-900 rounded-lg border border-yellow-600/30">
+            <div className="w-16 h-16 bg-red-600 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold text-white">
               2
             </div>
-            <h3 className="text-xl font-semibold mb-2">We Set Up</h3>
+            <h3 className="text-xl font-semibold mb-2 text-white">We Set Up</h3>
             <p className="text-gray-400">Our team arrives and sets up at your location</p>
           </div>
-          <div className="text-center p-6 bg-gray-900 rounded-lg border border-gray-800">
-            <div className="w-16 h-16 bg-gradient-to-r from-yellow-400 to-orange-500 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold text-dark">
+          <div className="text-center p-6 bg-gray-900 rounded-lg border border-yellow-600/30">
+            <div className="w-16 h-16 bg-red-600 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold text-white">
               3
             </div>
-            <h3 className="text-xl font-semibold mb-2">Enjoy!</h3>
+            <h3 className="text-xl font-semibold mb-2 text-white">Enjoy!</h3>
             <p className="text-gray-400">Experience authentic hibachi cooking</p>
           </div>
         </div>
@@ -205,7 +205,7 @@ export default function Booking() {
 
             <button
               type="submit"
-              className="w-full bg-gradient-to-r from-yellow-400 via-orange-500 to-red-600 text-dark font-bold text-lg px-8 py-4 rounded-lg hover:shadow-2xl hover:scale-105 transition-all duration-300 transform"
+              className="w-full bg-red-600 hover:bg-red-700 text-white font-bold text-lg px-8 py-4 rounded-lg transition-all duration-300 transform hover:scale-105"
             >
               Submit Reservation Request
             </button>

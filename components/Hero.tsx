@@ -10,54 +10,69 @@ export default function Hero() {
   }, []);
 
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
-      {/* Background Image/Video Placeholder */}
-      <div className="absolute inset-0 bg-gradient-to-b from-dark via-dark/90 to-dark">
-        <div className="absolute inset-0 bg-[url('/hero-bg.jpg')] bg-cover bg-center opacity-30"></div>
-        <div className="absolute inset-0 bg-gradient-to-t from-dark via-transparent to-dark/50"></div>
-      </div>
+    <section className="relative min-h-screen flex items-center overflow-hidden bg-black">
+      <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+          {/* Left Side - Visual */}
+          <div className={`relative h-[500px] lg:h-[600px] transition-all duration-1000 ${
+            isVisible ? "opacity-100 translate-x-0" : "opacity-0 -translate-x-10"
+          }`}>
+            <div className="absolute inset-0 bg-gradient-to-br from-red-900/20 via-orange-900/20 to-yellow-900/20 rounded-lg overflow-hidden">
+              {/* Placeholder for chef image/video */}
+              <div className="absolute inset-0 flex items-center justify-center bg-gray-900 rounded-lg">
+                <div className="text-center p-8">
+                  <div className="w-32 h-32 bg-red-600/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <svg className="w-16 h-16 text-red-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4" />
+                    </svg>
+                  </div>
+                  <p className="text-gray-400">Chef Image/Video</p>
+                </div>
+              </div>
+            </div>
+          </div>
 
-      {/* Animated Flames Effect */}
-      <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        <div className="absolute bottom-0 left-0 right-0 h-64 bg-gradient-to-t from-orange-500/20 via-red-500/10 to-transparent animate-pulse"></div>
-      </div>
+          {/* Right Side - Text */}
+          <div className={`text-white transition-all duration-1000 ${
+            isVisible ? "opacity-100 translate-x-0" : "opacity-0 translate-x-10"
+          }`}>
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold mb-6">
+              <span className="text-white">Premium Hibachi</span>
+              <br />
+              <span className="text-red-500">Catering At Your Place</span>
+            </h1>
+            <p className="text-lg sm:text-xl text-gray-300 mb-8 leading-relaxed">
+              We bring the show, flavors, and a chef-driven experience to your backyard or event.
+            </p>
+            <a
+              href="#reserve"
+              className="inline-block bg-red-600 hover:bg-red-700 text-white font-bold text-lg px-8 py-4 rounded-lg transition-all duration-300 transform hover:scale-105"
+            >
+              Book Now
+            </a>
 
-      {/* Content */}
-      <div className={`relative z-10 text-center px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto transition-all duration-1000 ${
-        isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
-      }`}>
-        <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold mb-6">
-          <span className="text-gradient">Authentic Hibachi</span>
-          <br />
-          <span className="text-white">Catering Experience</span>
-        </h1>
-        <p className="text-xl sm:text-2xl text-gray-300 mb-8 max-w-2xl mx-auto">
-          Bringing the excitement and flavor of hibachi cooking directly to your event. 
-          Experience premium teppanyaki service at your location.
-        </p>
-        <a
-          href="#reserve"
-          className="inline-block bg-gradient-to-r from-yellow-400 via-orange-500 to-red-600 text-dark font-bold text-lg px-8 py-4 rounded-lg hover:shadow-2xl hover:scale-105 transition-all duration-300 transform"
-        >
-          Book Now
-        </a>
-      </div>
-
-      {/* Scroll Indicator */}
-      <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
-        <svg
-          className="w-6 h-6 text-yellow-400"
-          fill="none"
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          strokeWidth="2"
-          viewBox="0 0 24 24"
-          stroke="currentColor"
-        >
-          <path d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
-        </svg>
+            {/* Statistics */}
+            <div className="mt-12 grid grid-cols-2 lg:grid-cols-4 gap-6 pt-8 border-t border-gray-800">
+              <div className="text-center">
+                <div className="text-3xl font-bold text-red-500 mb-1">5-Star</div>
+                <div className="text-sm text-gray-400">Culinary Experience</div>
+              </div>
+              <div className="text-center">
+                <div className="text-3xl font-bold text-red-500 mb-1">10,000+</div>
+                <div className="text-sm text-gray-400">Events Served</div>
+              </div>
+              <div className="text-center">
+                <div className="text-3xl font-bold text-red-500 mb-1">9 Years</div>
+                <div className="text-sm text-gray-400">of Excellence</div>
+              </div>
+              <div className="text-center">
+                <div className="text-3xl font-bold text-red-500 mb-1">99%</div>
+                <div className="text-sm text-gray-400">Guest Satisfaction</div>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   );
 }
-

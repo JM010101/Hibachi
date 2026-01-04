@@ -18,18 +18,18 @@ export default function Navbar() {
   }, []);
 
   const navLinks = [
-    { href: "/", label: "Home" },
-    { href: "#menu", label: "Menus" },
-    { href: "#reserve", label: "Reserve Now" },
-    { href: "#gallery", label: "Gallery" },
-    { href: "#about", label: "About Us" },
-    { href: "#faq", label: "FAQs" },
+    { href: "/", label: "HOME" },
+    { href: "#menu", label: "MENUS" },
+    { href: "#reserve", label: "RESERVE NOW" },
+    { href: "#gallery", label: "GALLERY" },
+    { href: "#about", label: "ABOUT US" },
+    { href: "#faq", label: "FAQS" },
   ];
 
   return (
     <nav
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled ? "bg-dark/95 backdrop-blur-sm shadow-lg" : "bg-transparent"
+      className={`fixed top-8 left-0 right-0 z-50 transition-all duration-300 ${
+        scrolled ? "bg-black/95 backdrop-blur-sm shadow-lg" : "bg-transparent"
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -45,18 +45,17 @@ export default function Navbar() {
                 priority
               />
             </div>
-            <span className="text-xl font-bold text-gradient hidden sm:block">
-              Hibachi SoCal
-            </span>
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden lg:flex items-center space-x-8">
+          <div className="hidden lg:flex items-center space-x-6">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
-                className="text-white hover:text-yellow-400 transition-colors font-medium"
+                className={`text-white hover:text-red-500 transition-colors font-semibold text-sm uppercase tracking-wide ${
+                  link.href === "/" ? "underline" : ""
+                }`}
               >
                 {link.label}
               </Link>
@@ -69,7 +68,7 @@ export default function Navbar() {
               href="https://instagram.com"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-white hover:text-yellow-400 transition-colors"
+              className="text-white hover:text-red-500 transition-colors"
               aria-label="Instagram"
             >
               <FaInstagram size={20} />
@@ -78,7 +77,7 @@ export default function Navbar() {
               href="https://facebook.com"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-white hover:text-yellow-400 transition-colors"
+              className="text-white hover:text-red-500 transition-colors"
               aria-label="Facebook"
             >
               <FaFacebook size={20} />
@@ -87,7 +86,7 @@ export default function Navbar() {
               href="https://youtube.com"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-white hover:text-yellow-400 transition-colors"
+              className="text-white hover:text-red-500 transition-colors"
               aria-label="YouTube"
             >
               <FaYoutube size={20} />
@@ -96,7 +95,7 @@ export default function Navbar() {
               href="https://tiktok.com"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-white hover:text-yellow-400 transition-colors"
+              className="text-white hover:text-red-500 transition-colors"
               aria-label="TikTok"
             >
               <FaTiktok size={20} />
@@ -116,14 +115,14 @@ export default function Navbar() {
 
       {/* Mobile Menu */}
       {isOpen && (
-        <div className="lg:hidden bg-dark/98 backdrop-blur-sm border-t border-gray-800">
+        <div className="lg:hidden bg-black/98 backdrop-blur-sm border-t border-gray-800">
           <div className="px-4 py-4 space-y-4">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
                 onClick={() => setIsOpen(false)}
-                className="block text-white hover:text-yellow-400 transition-colors font-medium"
+                className="block text-white hover:text-red-500 transition-colors font-semibold uppercase text-sm"
               >
                 {link.label}
               </Link>
@@ -133,7 +132,7 @@ export default function Navbar() {
                 href="https://instagram.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-white hover:text-yellow-400 transition-colors"
+                className="text-white hover:text-red-500 transition-colors"
                 aria-label="Instagram"
               >
                 <FaInstagram size={20} />
@@ -142,7 +141,7 @@ export default function Navbar() {
                 href="https://facebook.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-white hover:text-yellow-400 transition-colors"
+                className="text-white hover:text-red-500 transition-colors"
                 aria-label="Facebook"
               >
                 <FaFacebook size={20} />
@@ -151,7 +150,7 @@ export default function Navbar() {
                 href="https://youtube.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-white hover:text-yellow-400 transition-colors"
+                className="text-white hover:text-red-500 transition-colors"
                 aria-label="YouTube"
               >
                 <FaYoutube size={20} />
@@ -160,7 +159,7 @@ export default function Navbar() {
                 href="https://tiktok.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-white hover:text-yellow-400 transition-colors"
+                className="text-white hover:text-red-500 transition-colors"
                 aria-label="TikTok"
               >
                 <FaTiktok size={20} />

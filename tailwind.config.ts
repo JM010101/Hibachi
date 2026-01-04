@@ -17,6 +17,9 @@ const config: Config = {
         },
         dark: "#0A0A0A",
       },
+      backgroundColor: {
+        dark: "#0A0A0A",
+      },
     },
   },
   plugins: [],
